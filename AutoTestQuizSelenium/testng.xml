@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!-- 测试套件：可包含多个测试类或测试组 -->
+<suite name="LoginTestSuite" parallel="false" thread-count="1">
+    <!-- suite配置：parallel="false"表示不并行执行，thread-count="1"表示单线程 -->
+
+    <!-- 测试组：可自定义分组，方便筛选执行（如正向测试/负向测试） -->
+<!--    <groups>-->
+<!--        <define name="positive"> &lt;!&ndash; 正向测试组 &ndash;&gt;-->
+<!--            <include name="positiveLogin"/>-->
+<!--        </define>-->
+<!--        <define name="negative"> &lt;!&ndash; 负向测试组 &ndash;&gt;-->
+<!--            <include name="negativeLogin"/>-->
+<!--        </define>-->
+<!--    </groups>-->
+
+    <!-- 测试用例集：可包含多个测试类 -->
+    <test name="LoginTestCases" preserve-order="true">
+        <!-- preserve-order="true"：按配置顺序执行测试用例 -->
+
+        <!-- 1. 执行所有测试用例（不分组） -->
+        <classes>
+            <class name="com.test.testcase.LoginTests"/>
+            <class name="com.test.testcase.ExceptionTests"/>
+        </classes>
+<!--         2. 按组执行 -->
+<!--        <groups>-->
+<!--            <run>-->
+<!--                <include name="negative"/> &lt;!&ndash; 执行负向测试组 &ndash;&gt;-->
+<!--                <include name="positive"/> &lt;!&ndash; 执行正向测试组 &ndash;&gt;-->
+<!--            </run>-->
+<!--        </groups>-->
+<!--        &lt;!&ndash; 指定要扫描的测试类 &ndash;&gt;-->
+<!--        <classes>-->
+<!--            <class name="com.test.testcase.LoginTests"/>-->
+<!--        </classes>-->
+    </test>
+</suite>
