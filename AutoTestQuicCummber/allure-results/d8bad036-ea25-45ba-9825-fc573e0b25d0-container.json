@@ -1,0 +1,1 @@
+{"uuid":"d8bad036-ea25-45ba-9825-fc573e0b25d0","name":"Scenario: 登录系统（前置条件）","children":["bf3e53e6-c8de-49a4-9d33-b9b8c69ef95f"],"befores":[],"afters":[{"name":"com.orangehrm.steps.ClaimsSteps.tearDown()","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1760856256523,"stop":1760856256712}],"start":1760856179767,"stop":1760856256714}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Claims 双浏览器测试套件" parallel="false">
+
+    <!-- 1. Chrome浏览器测试 -->
+    <test name="Claims-Chrome测试">
+        <!-- 传递browser参数：chrome -->
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.orangehrm.runner.ClaimsTestRunner"/>
+        </classes>
+    </test>
+<!--    &lt;!&ndash; 2. Edge浏览器测试 &ndash;&gt;-->
+<!--    <test name="Claims-Edge测试">-->
+<!--        &lt;!&ndash; 传递browser参数：edge &ndash;&gt;-->
+<!--        <parameter name="browser" value="edge"/>-->
+<!--        <classes>-->
+<!--            <class name="com.orangehrm.runner.ClaimsTestRunner"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+
+</suite>

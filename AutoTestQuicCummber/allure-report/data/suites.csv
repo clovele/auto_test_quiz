@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  验证Assign Claims的创建、详情验证、费用添加及记录查询，支持Chrome/Edge双浏览器","109718","成功创建Assign Claims并添加Expenses","","Sun Oct 19 15:14:23 CST 2025","broken","Sun Oct 19 15:16:13 CST 2025","","OrangeHRM Assign Claims 全流程测试","成功创建Assign Claims并添加Expenses",""
+"","0","setUpClass","OrangeHRM Claims 双浏览器测试套件","Sun Oct 19 10:34:04 CST 2025","broken","Sun Oct 19 10:34:04 CST 2025","com.orangehrm.runner.ClaimsTestRunner","Claims-Edge测试","com.orangehrm.runner.ClaimsTestRunner","setUpClass"
+"  验证Assign Claims的创建、详情验证、费用添加及记录查询，支持Chrome/Edge双浏览器","9627","登录系统（前置条件）","","Sun Oct 19 15:05:58 CST 2025","passed","Sun Oct 19 15:06:08 CST 2025","","OrangeHRM Assign Claims 全流程测试","登录系统（前置条件）",""
+"","2","setupBrowser","OrangeHRM Claims 双浏览器测试套件","Sun Oct 19 10:34:04 CST 2025","broken","Sun Oct 19 10:34:04 CST 2025","com.orangehrm.runner.ClaimsTestRunner","Claims-Edge测试","com.orangehrm.runner.ClaimsTestRunner","setupBrowser"
+"  验证Assign Claims的创建、详情验证、费用添加及记录查询，支持Chrome/Edge双浏览器
+  After Scenario","819","清理环境","","Sun Oct 19 11:11:20 CST 2025","skipped","Sun Oct 19 11:11:21 CST 2025","","OrangeHRM Assign Claims 全流程测试","清理环境",""
+"","0","setUpClass","OrangeHRM Claims 双浏览器测试套件","Sun Oct 19 10:34:04 CST 2025","broken","Sun Oct 19 10:34:04 CST 2025","com.orangehrm.runner.ClaimsTestRunner","Claims-Chrome测试","com.orangehrm.runner.ClaimsTestRunner","setUpClass"

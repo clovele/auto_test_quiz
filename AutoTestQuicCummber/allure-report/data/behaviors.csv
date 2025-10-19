@@ -1,0 +1,5 @@
+"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
+"1","","0","OrangeHRM Assign Claims 全流程测试","0","0","成功创建Assign Claims并添加Expenses","0"
+"3","","0","","0","0","","0"
+"0","","0","OrangeHRM Assign Claims 全流程测试","1","0","登录系统（前置条件）","0"
+"0","","0","OrangeHRM Assign Claims 全流程测试","0","1","清理环境","0"

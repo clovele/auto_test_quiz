@@ -1,0 +1,1 @@
+{"uuid":"8384f962-8e8b-4cc6-86f2-13f4181380ff","name":"Scenario: 清理环境","children":["1f746ecd-532b-404c-ba1f-f5749faec1d6"],"befores":[],"afters":[{"name":"com.orangehrm.steps.ClaimsSteps.tearDown()","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1760861485320,"stop":1760861485511}],"start":1760861478504,"stop":1760861485511}
