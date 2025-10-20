@@ -7,7 +7,7 @@ Feature: OrangeHRM Assign Claims 全流程测试
     And 访问OrangeHRM登录页："https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
     And 等待登录页加载完成
     And 输入账号"Admin"和密码"admin123"
-    And 点击登录按钮
+    And 点击"login"按钮提交
     Then 验证成功进入系统首页
     And 截图："01_登录成功首页"
 
@@ -21,18 +21,27 @@ Feature: OrangeHRM Assign Claims 全流程测试
     When 点击"Employee Claims"选项卡
     And 等待2秒
     Then 点击"Assign Claim"选项卡
-    Then 验证显示"Create"按钮
+    Then 验证显示"Create"可提交按钮
     And 截图："03_EmployeeClaims页面"
 
     # 3. 填写Create Claim表单
-    When 点击"Create Claim Request"按钮
-    And 填写表单：
-      | 字段名         | 输入值          |
-      | Employee Name  | Amelia Brown    |
-      | Event          | Travel allowances |
-      | Currency       | Euro            |
+    And 输入"b"
+    And 等待5秒
+    And 验证下拉框成功展开
+    And 选择第1个
+    And 等待2秒
+    And 点击下拉选1
+    And 等待1秒
+    And 验证下拉选1成功展开
+    And 选择第4个
+    And 等待1秒
+    And 点击下拉选2
+    And 等待1秒
+    And 验证下拉选2成功展开
+    And 选择第46个
+    And 等待1秒
     And 截图："04_填写CreateClaim表单"
-    And 点击"Create"按钮
+    And 点击"Create"按钮提交
 
     # 4. 验证创建成功
     Then 验证显示成功提示："Claim Request created successfully"
@@ -69,4 +78,4 @@ Feature: OrangeHRM Assign Claims 全流程测试
     And 截图："09_列表页验证记录"
 
   Scenario: 清理环境
-    Then 关闭浏览器
+   Then 关闭浏览器

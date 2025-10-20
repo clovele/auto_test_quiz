@@ -1,0 +1,1 @@
+{"uuid":"47dce0d8-4f60-47ee-9207-1d8d9cd59c8c","name":"OrangeHRM Claims 双浏览器测试套件","children":["394174ba-5217-489d-80cf-8da463acab90"],"befores":[{"name":"setupBrowser","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1760972119194,"stop":1760972119209}],"afters":[],"start":1760972119189,"stop":1760972133416}

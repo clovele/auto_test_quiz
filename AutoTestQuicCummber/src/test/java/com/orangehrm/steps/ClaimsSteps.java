@@ -11,6 +11,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -72,9 +73,9 @@ public class ClaimsSteps {
         WaitUtils.waitForElementVisible(driver, pwdInput).sendKeys(password);
     }
 
-    @And("点击登录按钮")
-    public void clickLoginBtn() {
-        AllureUtils.logStep("点击登录按钮");
+    @And("点击{string}按钮提交")
+    public void clickSubmitBtn(String button) {
+        AllureUtils.logStep("点击"+button+"按钮提交");
         WebElement loginBtn = driver.findElement(By.xpath("//button[@type='submit']"));
         WaitUtils.waitForElementClickable(driver, loginBtn).click();
     }
@@ -122,6 +123,12 @@ public class ClaimsSteps {
     public void verifyButtonDisplayed(String btnText) {
         AllureUtils.logStep("验证显示" + btnText + "按钮");
         WebElement btn = driver.findElement(By.xpath("//button[text()='" + btnText + "']"));
+        Assert.assertTrue(btn.isDisplayed(), btnText + "按钮不可见");
+    }
+    @Then("验证显示{string}可提交按钮")
+    public void verifyButtonIsDisplayed(String btnText) {
+        AllureUtils.logStep("验证显示" + btnText + "可提交按钮");
+        WebElement btn = driver.findElement(By.xpath("//button[@type='submit']"));
         Assert.assertTrue(btn.isDisplayed(), btnText + "按钮不可见");
     }
 
@@ -175,7 +182,40 @@ public class ClaimsSteps {
             }
         }
     }
+    @And("输入{string}")
+    public void inputText(String text){
+        AllureUtils.logStep("输入：" + text);
+        WebElement input = driver.findElement(By.xpath("//input[@placeholder='Type for hints...']"));
+        WaitUtils.waitForElementVisible(driver, input).sendKeys("b");
 
+    }
+
+    @And("点击下拉选{int}")
+    public void clickSelect(int i){
+        AllureUtils.logStep("点击下拉选：" + i);
+        driver.findElement(By.xpath("(//i[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[1]")).click();
+    }
+    @And("验证下拉框成功展开")
+    public void verfySuccessSelectBox(){
+        AllureUtils.logStep("验证下拉框成功展开");
+        WebElement select = driver.findElement(By.xpath("(//div[@role='listbox'])"));
+        Assert.assertTrue(WaitUtils.waitForElementVisible(driver, select).isDisplayed(), "下拉框未展开");
+    }
+    @And("选择第{int}个")
+    public void clickSelectNum(int i){
+        AllureUtils.logStep("选择第：" + i + "个");
+        WebElement listbox = driver.findElement(By.xpath("(//div[@role='listbox'])"));
+        for(int j=0;j<i-1;j++){
+            listbox.sendKeys(Keys.ARROW_DOWN);
+        }
+        listbox.sendKeys(Keys.ENTER);
+    }
+    @And("验证下拉选{int}成功展开")
+    public void verfySuccessSelect(int i){
+        AllureUtils.logStep("验证下拉选：" + i +"成功展开");
+        WebElement select = driver.findElement(By.xpath("(//div[@role='listbox'])"));
+        Assert.assertTrue(WaitUtils.waitForElementVisible(driver, select).isDisplayed(), "下拉选未展开");
+    }
     @Then("验证显示成功提示：{string}")
     public void verifySuccessMsg(String expectedMsg) {
         AllureUtils.logStep("验证成功提示：" + expectedMsg);
