@@ -193,7 +193,7 @@ public class ClaimsSteps {
     @And("点击下拉选{int}")
     public void clickSelect(int i){
         AllureUtils.logStep("点击下拉选：" + i);
-        driver.findElement(By.xpath("(//i[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])[1]")).click();
+        driver.findElement(By.xpath("(//i[@class='oxd-icon bi-caret-down-fill oxd-select-text--arrow'])["+ i +"]")).click();
     }
     @And("验证下拉框成功展开")
     public void verfySuccessSelectBox(){
@@ -209,6 +209,12 @@ public class ClaimsSteps {
             listbox.sendKeys(Keys.ARROW_DOWN);
         }
         listbox.sendKeys(Keys.ENTER);
+    }
+    @And("选择{string}")
+    public void clickSelectNum(String option){
+        AllureUtils.logStep("选择" + option);
+        WebElement box = driver.findElement(By.xpath("//div[@role='listbox']//div[text()='"+ option+"']"));
+        box.click();
     }
     @And("验证下拉选{int}成功展开")
     public void verfySuccessSelect(int i){
